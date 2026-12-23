@@ -22,3 +22,4 @@ footer{background:#111827;color:#d1d5db;padding:36px 0}footer a{color:#fdba74}fo
 .hero-art svg{width:100%;height:auto;display:block}
 @media(max-width:760px){.hero-grid{grid-template-columns:1fr}.hero-art{order:-1;max-width:340px;margin:auto}}
 .brand-text{font-weight:800;font-size:24px;color:#ea580c}footer .brand-text{color:#fdba74}
+.lead{max-width:760px;font-size:1.05rem}.tick{padding-left:18px;margin:0}.btn.dark{background:#111827}.cta{background:#111827;color:#fff;text-align:center}.cta p{max-width:620px;margin:0 auto 16px;color:#d1d5db}
