@@ -1,0 +1,1 @@
+document.getElementById('menu').addEventListener('click',function(){var u=document.getElementById('nav-list');var o=u.classList.toggle('open');this.setAttribute('aria-expanded',o)});document.querySelectorAll('#nav-list a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('nav-list').classList.remove('open')})});
