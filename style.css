@@ -23,3 +23,8 @@ footer{background:#111827;color:#d1d5db;padding:36px 0}footer a{color:#fdba74}fo
 @media(max-width:760px){.hero-grid{grid-template-columns:1fr}.hero-art{order:-1;max-width:340px;margin:auto}}
 .brand-text{font-weight:800;font-size:24px;color:#ea580c}footer .brand-text{color:#fdba74}
 .lead{max-width:760px;font-size:1.05rem}.tick{padding-left:18px;margin:0}.btn.dark{background:#111827}.cta{background:#111827;color:#fff;text-align:center}.cta p{max-width:620px;margin:0 auto 16px;color:#d1d5db}
+.tw{overflow-x:auto;margin:16px 0}table{border-collapse:collapse;width:100%;min-width:560px;background:#fff}caption{text-align:left;font-weight:700;padding:8px 0}
+th,td{border:1px solid #e5e7eb;padding:10px 12px;text-align:left;vertical-align:top}thead th{background:#111827;color:#fff}tbody th{background:#fff7ed;white-space:nowrap}
+.chart{width:100%;max-width:520px;height:auto;display:block;margin:12px 0}.note{font-size:14px;color:#6b7280}
+.split{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;align-items:start}.art{width:100%;height:auto}
+@media(max-width:760px){.split{grid-template-columns:1fr}}
